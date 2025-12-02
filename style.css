@@ -1,0 +1,33 @@
+body {
+    /* Fundo gradiente animado simples */
+    background: linear-gradient(45deg, #ff0f7b, #f89b29);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.25); /* Transparente */
+    backdrop-filter: blur(10px); /* O desfoque atrás */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    padding: 20px;
+    max-width: 350px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+@keyframes flutuar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.hero-image {
+    width: 100%;
+    border-radius: 12px;
+    animation: flutuar 3s ease-in-out infinite;
+}
